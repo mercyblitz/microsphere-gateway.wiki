@@ -19,7 +19,7 @@ public class WebEndpointMappingGatewayAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.11-SNAPSHOT`
+- **Current Project Version:** `0.2.14-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -64,7 +64,6 @@ import io.microsphere.spring.cloud.gateway.server.webflux.autoconfigure.WebEndpo
 ## See Also
 
 - `WebEndpointMappingGlobalFilter`
-- `GatewayAutoConfiguration`
 
 ---
 
